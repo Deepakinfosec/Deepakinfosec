@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Deepak Choudhary
+# 👋 Hi, I'm Deepak Kumar Choudhary
 
 ### 🛡️ Cybersecurity Researcher | WAF Engineer | Threat Research | Security Automation
 
